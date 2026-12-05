@@ -1,0 +1,20 @@
+{
+  "name": "configurator",
+  "package": "configurator",
+  "version": "1.0.0",
+  "title": "مكتبة configurator — مكتبة configurator للغة APL للغة APL",
+  "description": "مكتبة configurator للغة APL. كلمات عربية للغة APL تلف حزمة configurator.",
+  "entry": "configurator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "configurator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "configurator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-configurator"
+}
